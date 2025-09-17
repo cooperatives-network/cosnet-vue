@@ -1,0 +1,27 @@
+{
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "editor.tabSize": 2,
+  "editor.rulers": [80],
+
+  // 保存时格式化(需要安装推荐的扩展)。
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": { "source.organizeImports": "always" },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  // 文件嵌套模式(根据需要启用)。
+  // "explorer.fileNesting.enabled": true,
+  // "explorer.fileNesting.expand": false,
+  "explorer.fileNesting.patterns": {
+    "tsconfig.json": "tsconfig.tsbuildinfo",
+    "package.json": "pnpm-lock.yaml",
+    "readme.md": "license, license-*"
+  },
+
+  // 使用工作区版本tsc以支持css-module的代码提示。
+  "typescript.tsdk": "node_modules/typescript/lib",
+
+  // 代码拼写检查器(需要安装推荐的扩展)。
+  "cSpell.ignorePaths": ["node_modules", "pnpm-lock.yaml", "LICENSE-*"],
+  "cSpell.words": ["cosnet", "esbenp", "esbuild", "nuxt", "oxlint"]
+}

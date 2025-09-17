@@ -1,0 +1,15 @@
+{
+  "recommendations": [
+    // 语言可框架。
+    "vue.volar",
+    "vitest.explorer",
+
+    // 配置相关。
+    "redhat.vscode-yaml",
+
+    // 代码质量相关。
+    "oxc.oxc-vscode",
+    "esbenp.prettier-vscode",
+    "streetsidesoftware.code-spell-checker"
+  ]
+}
